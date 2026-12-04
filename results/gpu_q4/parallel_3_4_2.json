@@ -1,0 +1,1911 @@
+[
+  {
+    "seconds": 0.1115021999999044,
+    "data": {
+      "index": 0,
+      "content": " Digital",
+      "tokens": [
+        13698
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 1,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.1218604000000596,
+    "data": {
+      "index": 0,
+      "content": " catalog",
+      "tokens": [
+        15922
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 2,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.13039049999997587,
+    "data": {
+      "index": 0,
+      "content": "ues",
+      "tokens": [
+        1101
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 3,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.13770770000019183,
+    "data": {
+      "index": 0,
+      "content": " describe",
+      "tokens": [
+        7276
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 4,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.14503860000013447,
+    "data": {
+      "index": 0,
+      "content": " the",
+      "tokens": [
+        279
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 5,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.15277299999979732,
+    "data": {
+      "index": 0,
+      "content": " author",
+      "tokens": [
+        3049
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 6,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.160203299999921,
+    "data": {
+      "index": 0,
+      "content": ",",
+      "tokens": [
+        11
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 7,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.1672924999998031,
+    "data": {
+      "index": 0,
+      "content": " title",
+      "tokens": [
+        2192
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 8,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.17439000000013039,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 9,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.18157960000007733,
+    "data": {
+      "index": 0,
+      "content": " subject",
+      "tokens": [
+        3704
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 10,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.1887155999997958,
+    "data": {
+      "index": 0,
+      "content": " of",
+      "tokens": [
+        314
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 11,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.19709160000002157,
+    "data": {
+      "index": 0,
+      "content": " each",
+      "tokens": [
+        1754
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 12,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.20421639999995023,
+    "data": {
+      "index": 0,
+      "content": " book",
+      "tokens": [
+        2236
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 13,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.21122860000014043,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 14,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.21821950000003199,
+    "data": {
+      "index": 0,
+      "content": " Libraries",
+      "tokens": [
+        52682
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 15,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.22522320000007312,
+    "data": {
+      "index": 0,
+      "content": " also",
+      "tokens": [
+        1048
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 16,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.2333146000000852,
+    "data": {
+      "index": 0,
+      "content": " organise",
+      "tokens": [
+        67570
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 17,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.2402634999998554,
+    "data": {
+      "index": 0,
+      "content": " lectures",
+      "tokens": [
+        43626
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 18,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.24731000000019776,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 19,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.25422130000015386,
+    "data": {
+      "index": 0,
+      "content": " reading",
+      "tokens": [
+        5122
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 20,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.2623567999999068,
+    "data": {
+      "index": 0,
+      "content": " groups",
+      "tokens": [
+        5038
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 21,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.2694013000000268,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 22,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.27640000000019427,
+    "data": {
+      "index": 0,
+      "content": "\n\n",
+      "tokens": [
+        271
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 23,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.28336559999979727,
+    "data": {
+      "index": 0,
+      "content": "<think>",
+      "tokens": [
+        248068
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 24,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.29039749999992637,
+    "data": {
+      "index": 0,
+      "content": "\n",
+      "tokens": [
+        198
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 25,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.2981752000000597,
+    "data": {
+      "index": 0,
+      "content": "Thinking",
+      "tokens": [
+        90700
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 26,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3053936999999678,
+    "data": {
+      "index": 0,
+      "content": " Process",
+      "tokens": [
+        8340
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 27,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3126281999998355,
+    "data": {
+      "index": 0,
+      "content": ":",
+      "tokens": [
+        25
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 28,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3198358999998163,
+    "data": {
+      "index": 0,
+      "content": "\n\n",
+      "tokens": [
+        271
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 29,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3276111000000128,
+    "data": {
+      "index": 0,
+      "content": "1",
+      "tokens": [
+        16
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 30,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3346468999998251,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 31,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.341722000000118,
+    "data": {
+      "index": 0,
+      "content": " ",
+      "tokens": [
+        220
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 32,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.34882040000002235,
+    "data": {
+      "index": 0,
+      "content": " **",
+      "tokens": [
+        2972
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 33,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3558253999999579,
+    "data": {
+      "index": 0,
+      "content": "An",
+      "tokens": [
+        2014
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 34,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.36358389999986684,
+    "data": {
+      "index": 0,
+      "content": "alyze",
+      "tokens": [
+        53983
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 35,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.37058859999979177,
+    "data": {
+      "index": 0,
+      "content": " the",
+      "tokens": [
+        279
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 36,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3777009000000362,
+    "data": {
+      "index": 0,
+      "content": " Request",
+      "tokens": [
+        5952
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 37,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3852726000000075,
+    "data": {
+      "index": 0,
+      "content": ":**",
+      "tokens": [
+        64700
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 38,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.3933622999998079,
+    "data": {
+      "index": 0,
+      "content": "\n",
+      "tokens": [
+        198
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 39,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.40046639999991385,
+    "data": {
+      "index": 0,
+      "content": "   ",
+      "tokens": [
+        262
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 40,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4075761999997667,
+    "data": {
+      "index": 0,
+      "content": " *",
+      "tokens": [
+        348
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 41,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.414600099999916,
+    "data": {
+      "index": 0,
+      "content": "  ",
+      "tokens": [
+        256
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 42,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.42208309999978155,
+    "data": {
+      "index": 0,
+      "content": " **",
+      "tokens": [
+        2972
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 43,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4299215999999433,
+    "data": {
+      "index": 0,
+      "content": "Task",
+      "tokens": [
+        6065
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 44,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4369531000002098,
+    "data": {
+      "index": 0,
+      "content": ":**",
+      "tokens": [
+        64700
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 45,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.44400439999981245,
+    "data": {
+      "index": 0,
+      "content": " Continue",
+      "tokens": [
+        14569
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 46,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.451016399999844,
+    "data": {
+      "index": 0,
+      "content": " the",
+      "tokens": [
+        279
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 47,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4590459999999439,
+    "data": {
+      "index": 0,
+      "content": " provided",
+      "tokens": [
+        3766
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 48,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4662036999998236,
+    "data": {
+      "index": 0,
+      "content": " factual",
+      "tokens": [
+        57879
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 49,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.47343529999989187,
+    "data": {
+      "index": 0,
+      "content": " text",
+      "tokens": [
+        1414
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 50,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4805931999999302,
+    "data": {
+      "index": 0,
+      "content": " in",
+      "tokens": [
+        303
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 51,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.48761740000009013,
+    "data": {
+      "index": 0,
+      "content": " English",
+      "tokens": [
+        6163
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 52,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.4953338000000258,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 53,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5026413999999022,
+    "data": {
+      "index": 0,
+      "content": "\n",
+      "tokens": [
+        198
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 54,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5102830999999242,
+    "data": {
+      "index": 0,
+      "content": "   ",
+      "tokens": [
+        262
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 55,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5177757000001293,
+    "data": {
+      "index": 0,
+      "content": " *",
+      "tokens": [
+        348
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 56,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5254190999999082,
+    "data": {
+      "index": 0,
+      "content": "  ",
+      "tokens": [
+        256
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 57,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5324587000000065,
+    "data": {
+      "index": 0,
+      "content": " **",
+      "tokens": [
+        2972
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 58,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5394725000001017,
+    "data": {
+      "index": 0,
+      "content": "Constraint",
+      "tokens": [
+        17355
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 59,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.546487900000102,
+    "data": {
+      "index": 0,
+      "content": ":**",
+      "tokens": [
+        64700
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 60,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5534757000000354,
+    "data": {
+      "index": 0,
+      "content": " Write",
+      "tokens": [
+        9357
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 61,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5611235000001216,
+    "data": {
+      "index": 0,
+      "content": " a",
+      "tokens": [
+        264
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 62,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5682809999998426,
+    "data": {
+      "index": 0,
+      "content": " detailed",
+      "tokens": [
+        11346
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 63,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5752704000001359,
+    "data": {
+      "index": 0,
+      "content": " continuation",
+      "tokens": [
+        39811
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 64,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5826631999998426,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 65,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5905899999997928,
+    "data": {
+      "index": 0,
+      "content": "\n",
+      "tokens": [
+        198
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 66,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.5978209999998398,
+    "data": {
+      "index": 0,
+      "content": "   ",
+      "tokens": [
+        262
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 67,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6047752999998011,
+    "data": {
+      "index": 0,
+      "content": " *",
+      "tokens": [
+        348
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 68,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6117061999998441,
+    "data": {
+      "index": 0,
+      "content": "  ",
+      "tokens": [
+        256
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 69,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6187528999998904,
+    "data": {
+      "index": 0,
+      "content": " **",
+      "tokens": [
+        2972
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 70,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6264108000000306,
+    "data": {
+      "index": 0,
+      "content": "Input",
+      "tokens": [
+        2425
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 71,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6337656999999126,
+    "data": {
+      "index": 0,
+      "content": " Text",
+      "tokens": [
+        2824
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 72,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6407797000001665,
+    "data": {
+      "index": 0,
+      "content": ":**",
+      "tokens": [
+        64700
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 73,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6477340999999797,
+    "data": {
+      "index": 0,
+      "content": " \"",
+      "tokens": [
+        328
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 74,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6547301000000516,
+    "data": {
+      "index": 0,
+      "content": "A",
+      "tokens": [
+        32
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 75,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6627551999999923,
+    "data": {
+      "index": 0,
+      "content": " public",
+      "tokens": [
+        569
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 76,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6699174000000312,
+    "data": {
+      "index": 0,
+      "content": " library",
+      "tokens": [
+        6522
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 77,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6768385999998827,
+    "data": {
+      "index": 0,
+      "content": " stores",
+      "tokens": [
+        10220
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 78,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6837414000001445,
+    "data": {
+      "index": 0,
+      "content": " books",
+      "tokens": [
+        6265
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 79,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6907024000001911,
+    "data": {
+      "index": 0,
+      "content": ",",
+      "tokens": [
+        11
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 80,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.6986299999998664,
+    "data": {
+      "index": 0,
+      "content": " maps",
+      "tokens": [
+        13640
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 81,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7065071000001808,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 82,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7138902000001508,
+    "data": {
+      "index": 0,
+      "content": " local",
+      "tokens": [
+        2136
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 83,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7212843000002067,
+    "data": {
+      "index": 0,
+      "content": " records",
+      "tokens": [
+        7189
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 84,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7292625000000044,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 85,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7364916000001358,
+    "data": {
+      "index": 0,
+      "content": " Readers",
+      "tokens": [
+        62239
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 86,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.743981900000108,
+    "data": {
+      "index": 0,
+      "content": " can",
+      "tokens": [
+        628
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 87,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.751003700000183,
+    "data": {
+      "index": 0,
+      "content": " borrow",
+      "tokens": [
+        16686
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 88,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7580398000000059,
+    "data": {
+      "index": 0,
+      "content": " books",
+      "tokens": [
+        6265
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 89,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7656855999998697,
+    "data": {
+      "index": 0,
+      "content": ",",
+      "tokens": [
+        11
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 90,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7730975999998009,
+    "data": {
+      "index": 0,
+      "content": " use",
+      "tokens": [
+        958
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 91,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7800711999998384,
+    "data": {
+      "index": 0,
+      "content": " computers",
+      "tokens": [
+        17943
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 92,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7870238999998946,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 93,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.7947218999997858,
+    "data": {
+      "index": 0,
+      "content": " study",
+      "tokens": [
+        3788
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 94,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8017017000001943,
+    "data": {
+      "index": 0,
+      "content": " in",
+      "tokens": [
+        303
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 95,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8088775000001078,
+    "data": {
+      "index": 0,
+      "content": " quiet",
+      "tokens": [
+        11012
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 96,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8165263000000778,
+    "data": {
+      "index": 0,
+      "content": " rooms",
+      "tokens": [
+        11683
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 97,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8235392000001411,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 98,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8315496000000167,
+    "data": {
+      "index": 0,
+      "content": " The",
+      "tokens": [
+        561
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 99,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8385914999998931,
+    "data": {
+      "index": 0,
+      "content": " staff",
+      "tokens": [
+        5395
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 100,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8457944000001589,
+    "data": {
+      "index": 0,
+      "content": " help",
+      "tokens": [
+        1438
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 101,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8533369000001585,
+    "data": {
+      "index": 0,
+      "content": " visitors",
+      "tokens": [
+        14811
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 102,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8611007999998037,
+    "data": {
+      "index": 0,
+      "content": " find",
+      "tokens": [
+        1423
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 103,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8681516999999985,
+    "data": {
+      "index": 0,
+      "content": " reliable",
+      "tokens": [
+        14294
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 104,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8752513999997973,
+    "data": {
+      "index": 0,
+      "content": " information",
+      "tokens": [
+        1928
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 105,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8822472000001653,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 106,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8892015000001265,
+    "data": {
+      "index": 0,
+      "content": " Digital",
+      "tokens": [
+        13698
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 107,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.8972509999998692,
+    "data": {
+      "index": 0,
+      "content": " catalog",
+      "tokens": [
+        15922
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 108,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9043219000000136,
+    "data": {
+      "index": 0,
+      "content": "ues",
+      "tokens": [
+        1101
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 109,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9113217999997687,
+    "data": {
+      "index": 0,
+      "content": " describe",
+      "tokens": [
+        7276
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 110,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9184942000001683,
+    "data": {
+      "index": 0,
+      "content": " the",
+      "tokens": [
+        279
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 111,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9265955000000758,
+    "data": {
+      "index": 0,
+      "content": " author",
+      "tokens": [
+        3049
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 112,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9341900999997961,
+    "data": {
+      "index": 0,
+      "content": ",",
+      "tokens": [
+        11
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 113,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9412163000001783,
+    "data": {
+      "index": 0,
+      "content": " title",
+      "tokens": [
+        2192
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 114,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9482100000000173,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 115,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9552024999998139,
+    "data": {
+      "index": 0,
+      "content": " subject",
+      "tokens": [
+        3704
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 116,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9631791000001613,
+    "data": {
+      "index": 0,
+      "content": " of",
+      "tokens": [
+        314
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 117,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9706630000000587,
+    "data": {
+      "index": 0,
+      "content": " each",
+      "tokens": [
+        1754
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 118,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9777500000000146,
+    "data": {
+      "index": 0,
+      "content": " book",
+      "tokens": [
+        2236
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 119,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9846600000000763,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 120,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9925099000001865,
+    "data": {
+      "index": 0,
+      "content": " Libraries",
+      "tokens": [
+        52682
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 121,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 0.9995482999997876,
+    "data": {
+      "index": 0,
+      "content": " also",
+      "tokens": [
+        1048
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 122,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.0069938999999977,
+    "data": {
+      "index": 0,
+      "content": " organise",
+      "tokens": [
+        67570
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 123,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.013992000000144,
+    "data": {
+      "index": 0,
+      "content": " lectures",
+      "tokens": [
+        43626
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 124,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.0211095999998179,
+    "data": {
+      "index": 0,
+      "content": " and",
+      "tokens": [
+        321
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 125,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.0291080000001784,
+    "data": {
+      "index": 0,
+      "content": " reading",
+      "tokens": [
+        5122
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 126,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.0362826000000496,
+    "data": {
+      "index": 0,
+      "content": " groups",
+      "tokens": [
+        5038
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 127,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.0449717000001328,
+    "data": {
+      "index": 0,
+      "content": ".",
+      "tokens": [
+        13
+      ],
+      "stop": false,
+      "id_slot": -1,
+      "tokens_predicted": 128,
+      "tokens_evaluated": 100
+    }
+  },
+  {
+    "seconds": 1.045009200000095,
+    "data": {
+      "index": 0,
+      "content": "",
+      "tokens": [],
+      "id_slot": 2,
+      "stop": true,
+      "model": "models\\Qwen3.5-4B-Q4_K_M.gguf",
+      "tokens_predicted": 128,
+      "tokens_evaluated": 100,
+      "generation_settings": {
+        "seed": 42,
+        "temperature": 0.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 1,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 128,
+        "n_predict": 128,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": true,
+        "stream": true,
+        "logit_bias": [
+          {
+            "bias": null,
+            "token": 248044
+          },
+          {
+            "bias": null,
+            "token": 248046
+          },
+          {
+            "bias": null,
+            "token": 248063
+          },
+          {
+            "bias": null,
+            "token": 248064
+          },
+          {
+            "bias": null,
+            "token": 248065
+          }
+        ],
+        "n_probs": 0,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [],
+        "chat_format": "Content-only",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "Continue the following factual text in English. Write a detailed continuation.\n\nA public library stores books, maps and local records. Readers can borrow books, use computers and study in quiet rooms. The staff help visitors find reliable information. Digital catalogues describe the author, title and subject of each book. Libraries also organise lectures and reading groups. A public library stores books, maps and local records. Readers can borrow books, use computers and study in quiet rooms. The staff help visitors find reliable information.",
+      "has_new_line": true,
+      "truncated": false,
+      "stop_type": "limit",
+      "stopping_word": "",
+      "tokens_cached": 227,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 100,
+        "prompt_ms": 107.71,
+        "prompt_per_token_ms": 1.0771,
+        "prompt_per_second": 928.4189026088571,
+        "predicted_n": 128,
+        "predicted_ms": 932.164,
+        "predicted_per_token_ms": 7.339874015748031,
+        "predicted_per_second": 136.2421204852365
+      }
+    }
+  }
+]

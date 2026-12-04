@@ -1,0 +1,14 @@
+{
+  "cpu_q4": {
+    "gpu_layers": 0,
+    "total_layers": 33
+  },
+  "gpu_q4": {
+    "gpu_layers": 33,
+    "total_layers": 33
+  },
+  "gpu_q8": {
+    "gpu_layers": 33,
+    "total_layers": 33
+  }
+}

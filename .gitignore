@@ -1,0 +1,5 @@
+models/
+bin/
+.venv/
+__pycache__/
+.downloads/
